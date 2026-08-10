@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Calculate Chaldean and Pythagorean numerology values for first name, last name, and full name.">
+  <title>Name Numerology Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <div class="badge">NUMEROLOGY</div>
+      <h1>Name Numerology Calculator</h1>
+      <p>Calculate Chaldean and Pythagorean values for your first name, last name, and full name.</p>
+    </header>
+
+    <section class="card form-card" aria-labelledby="input-title">
+      <h2 id="input-title">Enter a name</h2>
+      <div class="inputs">
+        <label>First name<input id="firstName" type="text" autocomplete="given-name" placeholder="e.g. Nitin"></label>
+        <label>Last name<input id="lastName" type="text" autocomplete="family-name" placeholder="e.g. Chauhan"></label>
+      </div>
+      <button id="calculate" type="button">Calculate numerology</button>
+      <p id="error" class="error" role="alert" hidden>Please enter at least a first name or last name.</p>
+    </section>
+
+    <section id="results" hidden>
+      <div class="results-heading">
+        <h2>Results</h2>
+        <p>Letter values, totals, and reduced sums for each name.</p>
+      </div>
+      <div id="resultGrid" class="result-grid"></div>
+    </section>
+
+    <footer>Chaldean &amp; Pythagorean systems</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
